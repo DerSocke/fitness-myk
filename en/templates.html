@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Templates for plans and challenges · Fitness Myk</title>
+<meta name="description" content="Ready-made workout plans and challenges for Fitness Myk: full body, push/pull/legs, upper/lower, core, 1,000 push-ups. Add them to the app with one tap.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../templates.css">
+<link rel="alternate" hreflang="de" href="https://dersocke.github.io/fitness-myk/vorlagen.html">
+<link rel="alternate" hreflang="en" href="https://dersocke.github.io/fitness-myk/en/templates.html">
+<link rel="alternate" hreflang="fr" href="https://dersocke.github.io/fitness-myk/fr/modeles.html">
+</head>
+<body>
+
+<header class="tpl-head">
+  <div class="wrap">
+    <div class="tpl-top"><a class="back" href="./">← Fitness Myk</a><nav class="lang" aria-label="Language"><a href="../vorlagen.html" lang="de" hreflang="de">DE</a><a href="templates.html" lang="en" aria-current="page">EN</a><a href="../fr/modeles.html" lang="fr" hreflang="fr">FR</a></nav></div>
+    <h1>Templates for plans and challenges</h1>
+    <p>Ready-made workout plans and challenges to add to the app. Afterwards you can change everything in the app the way you like.</p>
+    <ol class="tpl-steps">
+      <li>Pick a template</li>
+      <li>Tap “Add to Fitness Myk”</li>
+      <li>Check it in the app and add it</li>
+    </ol>
+  </div>
+</header>
+
+<main class="wrap tpl-main">
+  <p id="notice" class="tpl-notice" hidden></p>
+  <div class="tpl-filter" role="group" aria-label="Filter">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="plan" aria-pressed="false">Plans</button>
+    <button type="button" data-filter="challenge" aria-pressed="false">Challenges</button>
+  </div>
+  <div id="templates" class="tpl-grid"></div>
+  <noscript><p>This page needs JavaScript to show the templates.</p></noscript>
+
+  <p class="tpl-disclaimer">
+    Templates contain no weights. If the app already knows an exercise, it suggests your last weight;
+    otherwise you enter it in your first workout. Exercises you already have are reused so your history
+    stays together; before adding, you can match each exercise to one of your own.
+  </p>
+  <p class="tpl-disclaimer">
+    The templates are general suggestions and do not replace advice from a trainer or doctor.
+    Start with light weights, progress slowly and listen to your body.
+  </p>
+</main>
+
+<footer class="tpl-foot">
+  <div class="wrap"><a href="./">Home</a><a href="help.html">Help</a><a href="privacy.html">Privacy</a><a href="legal-notice.html">Legal notice</a></div>
+</footer>
+
+<script type="application/json" id="template-data">
+{
+  "lang": "en-US",
+  "ui": {
+    "add": "Add to Fitness Myk",
+    "phoneOnly": "Open this page on your phone (Android or iPhone) to add it.",
+    "iosMissing": "Nothing happened? Then Fitness Myk is not on this device or older than version 1.12.",
+    "appStore": "Go to the App Store",
+    "desktopNote": "To add a template, open this page on your Android phone or iPhone, easiest in the app via the menu → Templates.",
+    "showExercises": "Show exercises",
+    "showDetails": "Show details",
+    "sets": "{sets} × {reps}",
+    "warmup": "{n} warm-up set",
+    "pause": "{s} s rest",
+    "challenge": "{days} days · {total} reps in total",
+    "rhythm": "light and hard days alternate",
+    "rising": "from {a} to {b} a day",
+    "daily": "{reps} every day"
+  },
+  "exercises": {
+    "squat": { "name": "Squat", "pause": 120, "notes": "Feet about shoulder-width, knees follow the toes. Keep your back straight and go as deep as you can with good form." },
+    "bench": { "name": "Bench Press", "pause": 120, "notes": "Shoulder blades together and down, feet firmly on the floor. Lower the bar under control to your lower chest." },
+    "pulldown": { "name": "Lat Pulldown", "pause": 90, "notes": "Chest up, pull the bar to your upper chest without swinging your back." },
+    "rdl": { "name": "Romanian Deadlift", "pause": 120, "notes": "Knees slightly bent, push your hips back, back straight. Keep the bar close to your legs." },
+    "dbpress": { "name": "Dumbbell Shoulder Press", "pause": 90, "notes": "Brace your core, do not arch your back. Bring the dumbbells almost together overhead." },
+    "crunch": { "name": "Crunches", "pause": 60, "notes": "Lift only your shoulders off the floor and lower slowly." },
+    "incline": { "name": "Incline Dumbbell Press", "pause": 90, "notes": "Bench at 30 to 45 degrees. Lower the dumbbells under control beside your chest." },
+    "lateral": { "name": "Lateral Raises", "pause": 60, "notes": "Light weight, arms slightly bent, raise to shoulder height without swinging." },
+    "pushdown": { "name": "Cable Triceps Pushdown", "pause": 60, "notes": "Elbows stay at your sides, only your forearms move." },
+    "pullup": { "name": "Pull-ups", "pause": 120, "notes": "From a dead hang until your chin is over the bar. Too hard? Use a band or an assisted machine." },
+    "row": { "name": "Barbell Row", "pause": 90, "notes": "Lean forward with a straight back and pull the bar to your belly button." },
+    "facepull": { "name": "Face Pulls", "pause": 60, "notes": "Rope at eye level, pull towards your face and turn your hands outwards." },
+    "curl": { "name": "Dumbbell Curls", "pause": 60, "notes": "Elbows at your sides, no swinging, lower slowly." },
+    "legpress": { "name": "Leg Press", "pause": 90, "notes": "Feet shoulder-width, do not fully lock your knees, lower back stays on the pad." },
+    "legcurl": { "name": "Leg Curl", "pause": 60, "notes": "Curl slowly, hold briefly, return under control." },
+    "calf": { "name": "Calf Raises", "pause": 45, "notes": "All the way up on your toes, hold briefly, stretch fully at the bottom." },
+    "lunge": { "name": "Lunges", "pause": 90, "notes": "Long step, back knee towards the floor, front knee over the foot. Reps per leg." },
+    "legraise": { "name": "Lying Leg Raises", "pause": 45, "notes": "Lower back stays on the floor, lower your legs slowly." },
+    "twist": { "name": "Russian Twists", "pause": 45, "notes": "Lean back slightly and rotate your torso, not just your arms." },
+    "birddog": { "name": "Bird Dog", "pause": 45, "notes": "On all fours, extend one arm and the opposite leg, keep your hips still. Reps per side." },
+    "backext": { "name": "Back Extensions", "pause": 45, "notes": "Rise slowly to a straight line, do not overextend." }
+  },
+  "templates": [
+    {
+      "id": "full-body", "type": "plan",
+      "title": "Full body for beginners",
+      "tags": ["Beginner", "2–3× a week", "Gym"],
+      "description": "One plan for the whole body with six basic exercises. Ideal for the first months: two to three times a week, with at least one rest day in between.",
+      "plans": [
+        { "name": "Full body", "notes": "Start with light weights and clean form. Once you hit the reps in every set, add a little weight next time.",
+          "entries": [
+            { "exercise": "squat", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 10, "pause": 120 }, { "reps": 10, "pause": 120 }, { "reps": 10, "pause": 120 } ] },
+            { "exercise": "bench", "sets": 3, "reps": 10, "pause": 90 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "crunch", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "push-pull-legs", "type": "plan",
+      "title": "Push / Pull / Legs",
+      "tags": ["Advanced", "3–6× a week", "Gym"],
+      "description": "Three plans, split into pushing, pulling and legs. You train them in order, once or twice a week.",
+      "plans": [
+        { "name": "Push", "notes": "Chest, shoulders and triceps.",
+          "entries": [
+            { "exercise": "bench", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 } ] },
+            { "exercise": "incline", "sets": 3, "reps": 10 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "lateral", "sets": 3, "reps": 12 },
+            { "exercise": "pushdown", "sets": 3, "reps": 12 }
+          ] },
+        { "name": "Pull", "notes": "Back and biceps.",
+          "entries": [
+            { "exercise": "pullup", "sets": 3, "reps": 8 },
+            { "exercise": "row", "sets": 3, "reps": 10 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "facepull", "sets": 3, "reps": 15 },
+            { "exercise": "curl", "sets": 3, "reps": 12 }
+          ] },
+        { "name": "Legs", "notes": "Legs and glutes.",
+          "entries": [
+            { "exercise": "squat", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 } ] },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "legpress", "sets": 3, "reps": 12 },
+            { "exercise": "legcurl", "sets": 3, "reps": 12 },
+            { "exercise": "calf", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "upper-lower", "type": "plan",
+      "title": "Upper / Lower",
+      "tags": ["Intermediate", "4× a week", "Gym"],
+      "description": "Two plans in turn, each twice a week. More variety than full body, less effort than push/pull/legs.",
+      "plans": [
+        { "name": "Upper body",
+          "entries": [
+            { "exercise": "bench", "sets": 3, "reps": 8 },
+            { "exercise": "row", "sets": 3, "reps": 8, "pause": 120 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "curl", "sets": 2, "reps": 12 },
+            { "exercise": "pushdown", "sets": 2, "reps": 12 }
+          ] },
+        { "name": "Lower body",
+          "entries": [
+            { "exercise": "squat", "sets": 3, "reps": 8 },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "lunge", "sets": 3, "reps": 10 },
+            { "exercise": "legcurl", "sets": 3, "reps": 12 },
+            { "exercise": "calf", "sets": 3, "reps": 15 },
+            { "exercise": "crunch", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "core", "type": "plan",
+      "title": "Abs and core",
+      "tags": ["For everyone", "no equipment", "about 15 minutes"],
+      "description": "A short plan for abs and lower back, without any equipment. Good as a finisher after training or at home.",
+      "plans": [
+        { "name": "Abs and core", "notes": "Slow and controlled, keep your abs tight.",
+          "entries": [
+            { "exercise": "crunch", "sets": 3, "reps": 15, "pause": 45 },
+            { "exercise": "legraise", "sets": 3, "reps": 12 },
+            { "exercise": "twist", "sets": 3, "reps": 20 },
+            { "exercise": "birddog", "sets": 3, "reps": 10 },
+            { "exercise": "backext", "sets": 3, "reps": 12 }
+          ] }
+      ]
+    },
+    {
+      "id": "1000-push-ups", "type": "challenge",
+      "title": "1,000 push-ups in 24 days",
+      "tags": ["Challenge", "24 days", "no equipment"],
+      "description": "The well-known challenge: 1,000 push-ups over 24 days with light and hard days. You can split each day, for example 20 + 20 + 10.",
+      "challenges": [ { "name": "1,000 push-ups", "exercise": "Push-ups", "total": 1000, "days": 24 } ]
+    },
+    {
+      "id": "30-day-squats", "type": "challenge",
+      "title": "30 days of squats",
+      "tags": ["Challenge", "30 days", "no equipment"],
+      "description": "A few more every day: you start with 20 squats and add 2 each day.",
+      "challenges": [ { "name": "30 days of squats", "exercise": "Squats", "start": 20, "step": 2, "days": 30 } ]
+    },
+    {
+      "id": "30-day-lunges", "type": "challenge",
+      "title": "30 days of lunges",
+      "tags": ["Challenge", "30 days", "no equipment"],
+      "description": "40 lunges every day, 20 per leg. Steady and good for getting started.",
+      "challenges": [ { "name": "30 days of lunges", "exercise": "Lunges", "reps": 40, "days": 30 } ]
+    }
+  ]
+}
+</script>
+<script src="../templates.js"></script>
+</body>
+</html>

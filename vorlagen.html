@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vorlagen für Pläne und Challenges · Fitness Myk</title>
+<meta name="description" content="Fertige Trainingspläne und Challenges für Fitness Myk: Ganzkörper, Push/Pull/Beine, Oberkörper/Unterkörper, Bauch und Rumpf, 1.000 Liegestütze. Mit einem Tipp in die App übernehmen.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="templates.css">
+<link rel="alternate" hreflang="de" href="https://dersocke.github.io/fitness-myk/vorlagen.html">
+<link rel="alternate" hreflang="en" href="https://dersocke.github.io/fitness-myk/en/templates.html">
+<link rel="alternate" hreflang="fr" href="https://dersocke.github.io/fitness-myk/fr/modeles.html">
+</head>
+<body>
+
+<header class="tpl-head">
+  <div class="wrap">
+    <div class="tpl-top"><a class="back" href="./">← Fitness Myk</a><nav class="lang" aria-label="Sprache"><a href="vorlagen.html" lang="de" aria-current="page">DE</a><a href="en/templates.html" lang="en" hreflang="en">EN</a><a href="fr/modeles.html" lang="fr" hreflang="fr">FR</a></nav></div>
+    <h1>Vorlagen für Pläne und Challenges</h1>
+    <p>Fertige Trainingspläne und Challenges zum Übernehmen. Danach kannst du in der App alles nach deinen Wünschen ändern.</p>
+    <ol class="tpl-steps">
+      <li>Vorlage aussuchen</li>
+      <li>„In Fitness Myk übernehmen“ tippen</li>
+      <li>In der App prüfen und übernehmen</li>
+    </ol>
+  </div>
+</header>
+
+<main class="wrap tpl-main">
+  <p id="notice" class="tpl-notice" hidden></p>
+  <div class="tpl-filter" role="group" aria-label="Filter">
+    <button type="button" data-filter="all" aria-pressed="true">Alle</button>
+    <button type="button" data-filter="plan" aria-pressed="false">Pläne</button>
+    <button type="button" data-filter="challenge" aria-pressed="false">Challenges</button>
+  </div>
+  <div id="templates" class="tpl-grid"></div>
+  <noscript><p>Für die Vorlagen braucht diese Seite JavaScript.</p></noscript>
+
+  <p class="tpl-disclaimer">
+    Die Vorlagen enthalten keine Gewichte. Kennt die App eine Übung schon, schlägt sie dein letztes Gewicht vor,
+    sonst trägst du es im ersten Training ein. Übungen, die du schon hast, verwendet die App weiter, damit dein
+    Verlauf erhalten bleibt; vor dem Übernehmen kannst du jede Übung einer eigenen zuordnen.
+  </p>
+  <p class="tpl-disclaimer">
+    Die Vorlagen sind allgemeine Vorschläge und ersetzen keine Beratung durch Trainer oder Arzt.
+    Beginne mit leichtem Gewicht, steigere dich langsam und hör auf deinen Körper.
+  </p>
+</main>
+
+<footer class="tpl-foot">
+  <div class="wrap"><a href="./">Startseite</a><a href="hilfe.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></div>
+</footer>
+
+<script type="application/json" id="template-data">
+{
+  "lang": "de-DE",
+  "ui": {
+    "add": "In Fitness Myk übernehmen",
+    "phoneOnly": "Zum Übernehmen diese Seite am Handy öffnen (Android oder iPhone).",
+    "iosMissing": "Nichts passiert? Dann fehlt Fitness Myk auf diesem Gerät oder die App ist älter als Version 1.12.",
+    "appStore": "Zum App Store",
+    "desktopNote": "Zum Übernehmen öffne diese Seite auf deinem Android-Handy oder iPhone, am einfachsten in der App über das Menü → Vorlagen.",
+    "showExercises": "Übungen ansehen",
+    "showDetails": "Details ansehen",
+    "sets": "{sets} × {reps}",
+    "warmup": "{n} Aufwärmsatz",
+    "pause": "{s} s Pause",
+    "challenge": "{days} Tage · insgesamt {total} Wiederholungen",
+    "rhythm": "leichte und schwere Tage im Wechsel",
+    "rising": "von {a} bis {b} am Tag",
+    "daily": "{reps} jeden Tag"
+  },
+  "exercises": {
+    "squat": { "name": "Kniebeuge", "pause": 120, "notes": "Füße etwa schulterbreit, Knie folgen den Fußspitzen. Rücken gerade, so tief, wie du sauber kommst." },
+    "bench": { "name": "Bankdrücken", "pause": 120, "notes": "Schulterblätter zusammen und nach unten, Füße fest am Boden. Stange kontrolliert zur unteren Brust." },
+    "pulldown": { "name": "Latziehen", "pause": 90, "notes": "Brust raus, Stange zur oberen Brust ziehen, ohne Schwung aus dem Rücken." },
+    "rdl": { "name": "Rumänisches Kreuzheben", "pause": 120, "notes": "Knie leicht gebeugt, Hüfte nach hinten schieben, Rücken gerade. Stange bleibt nah an den Beinen." },
+    "dbpress": { "name": "Schulterdrücken Kurzhantel", "pause": 90, "notes": "Bauch fest, kein Hohlkreuz. Hanteln über dem Kopf fast zusammenführen." },
+    "crunch": { "name": "Crunches", "pause": 60, "notes": "Nur die Schultern vom Boden heben, langsam ablassen." },
+    "incline": { "name": "Schrägbankdrücken Kurzhantel", "pause": 90, "notes": "Bank auf 30 bis 45 Grad. Hanteln kontrolliert seitlich der Brust absenken." },
+    "lateral": { "name": "Seitheben", "pause": 60, "notes": "Leichtes Gewicht, Arme leicht gebeugt, bis Schulterhöhe heben, nicht schwingen." },
+    "pushdown": { "name": "Trizepsdrücken am Kabel", "pause": 60, "notes": "Ellenbogen bleiben am Körper, nur die Unterarme bewegen sich." },
+    "pullup": { "name": "Klimmzüge", "pause": 120, "notes": "Aus dem gestreckten Hang, bis das Kinn über der Stange ist. Zu schwer? Mit Band oder an der Maschine mit Unterstützung." },
+    "row": { "name": "Langhantelrudern", "pause": 90, "notes": "Oberkörper nach vorn geneigt, Rücken gerade, Stange zum Bauchnabel ziehen." },
+    "facepull": { "name": "Face Pulls", "pause": 60, "notes": "Seil auf Augenhöhe zum Gesicht ziehen, Hände dabei nach außen drehen." },
+    "curl": { "name": "Bizepscurls Kurzhantel", "pause": 60, "notes": "Ellenbogen am Körper, ohne Schwung, langsam ablassen." },
+    "legpress": { "name": "Beinpresse", "pause": 90, "notes": "Füße schulterbreit, Knie nicht ganz durchstrecken, unterer Rücken bleibt an der Lehne." },
+    "legcurl": { "name": "Beinbeuger", "pause": 60, "notes": "Langsam beugen, kurz halten, kontrolliert zurück." },
+    "calf": { "name": "Wadenheben", "pause": 45, "notes": "Ganz hoch auf die Zehen, oben kurz halten, unten voll dehnen." },
+    "lunge": { "name": "Ausfallschritte", "pause": 90, "notes": "Großer Schritt, hinteres Knie Richtung Boden, vorderes Knie über dem Fuß. Wiederholungen je Bein." },
+    "legraise": { "name": "Beinheben liegend", "pause": 45, "notes": "Unterer Rücken bleibt am Boden, Beine langsam ablassen." },
+    "twist": { "name": "Russian Twists", "pause": 45, "notes": "Oberkörper leicht zurücklehnen und den Rumpf drehen, nicht nur die Arme." },
+    "birddog": { "name": "Bird Dog", "pause": 45, "notes": "Im Vierfüßlerstand Arm und gegenüberliegendes Bein strecken, Becken bleibt ruhig. Wiederholungen je Seite." },
+    "backext": { "name": "Rückenstrecken", "pause": 45, "notes": "Langsam bis zur geraden Linie aufrichten, nicht überstrecken." }
+  },
+  "templates": [
+    {
+      "id": "ganzkoerper", "type": "plan",
+      "title": "Ganzkörper für Einsteiger",
+      "tags": ["Einsteiger", "2–3× pro Woche", "Studio"],
+      "description": "Ein Plan für den ganzen Körper mit sechs Grundübungen. Ideal für die ersten Monate: zwei- bis dreimal pro Woche, mit mindestens einem Tag Pause dazwischen.",
+      "plans": [
+        { "name": "Ganzkörper", "notes": "Mit leichtem Gewicht beginnen und sauber ausführen. Schaffst du in allen Sätzen die Wiederholungen, nimm beim nächsten Mal etwas mehr Gewicht.",
+          "entries": [
+            { "exercise": "squat", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 10, "pause": 120 }, { "reps": 10, "pause": 120 }, { "reps": 10, "pause": 120 } ] },
+            { "exercise": "bench", "sets": 3, "reps": 10, "pause": 90 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "crunch", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "push-pull-beine", "type": "plan",
+      "title": "Push / Pull / Beine",
+      "tags": ["Fortgeschrittene", "3–6× pro Woche", "Studio"],
+      "description": "Drei Pläne, aufgeteilt nach Drücken, Ziehen und Beinen. Du trainierst sie der Reihe nach, ein- oder zweimal pro Woche.",
+      "plans": [
+        { "name": "Push", "notes": "Brust, Schultern und Trizeps.",
+          "entries": [
+            { "exercise": "bench", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 } ] },
+            { "exercise": "incline", "sets": 3, "reps": 10 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "lateral", "sets": 3, "reps": 12 },
+            { "exercise": "pushdown", "sets": 3, "reps": 12 }
+          ] },
+        { "name": "Pull", "notes": "Rücken und Bizeps.",
+          "entries": [
+            { "exercise": "pullup", "sets": 3, "reps": 8 },
+            { "exercise": "row", "sets": 3, "reps": 10 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "facepull", "sets": 3, "reps": 15 },
+            { "exercise": "curl", "sets": 3, "reps": 12 }
+          ] },
+        { "name": "Beine", "notes": "Beine und Po.",
+          "entries": [
+            { "exercise": "squat", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 } ] },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "legpress", "sets": 3, "reps": 12 },
+            { "exercise": "legcurl", "sets": 3, "reps": 12 },
+            { "exercise": "calf", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "oberkoerper-unterkoerper", "type": "plan",
+      "title": "Oberkörper / Unterkörper",
+      "tags": ["Mittel", "4× pro Woche", "Studio"],
+      "description": "Zwei Pläne im Wechsel, jeder zweimal pro Woche. Mehr Abwechslung als Ganzkörper, weniger Aufwand als Push/Pull/Beine.",
+      "plans": [
+        { "name": "Oberkörper",
+          "entries": [
+            { "exercise": "bench", "sets": 3, "reps": 8 },
+            { "exercise": "row", "sets": 3, "reps": 8, "pause": 120 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "curl", "sets": 2, "reps": 12 },
+            { "exercise": "pushdown", "sets": 2, "reps": 12 }
+          ] },
+        { "name": "Unterkörper",
+          "entries": [
+            { "exercise": "squat", "sets": 3, "reps": 8 },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "lunge", "sets": 3, "reps": 10 },
+            { "exercise": "legcurl", "sets": 3, "reps": 12 },
+            { "exercise": "calf", "sets": 3, "reps": 15 },
+            { "exercise": "crunch", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "bauch-rumpf", "type": "plan",
+      "title": "Bauch und Rumpf",
+      "tags": ["Für alle", "ohne Geräte", "etwa 15 Minuten"],
+      "description": "Kurzer Plan für Bauch und unteren Rücken, ganz ohne Geräte. Gut als Abschluss nach dem Training oder für zu Hause.",
+      "plans": [
+        { "name": "Bauch und Rumpf", "notes": "Langsam und kontrolliert, die Spannung im Bauch halten.",
+          "entries": [
+            { "exercise": "crunch", "sets": 3, "reps": 15, "pause": 45 },
+            { "exercise": "legraise", "sets": 3, "reps": 12 },
+            { "exercise": "twist", "sets": 3, "reps": 20 },
+            { "exercise": "birddog", "sets": 3, "reps": 10 },
+            { "exercise": "backext", "sets": 3, "reps": 12 }
+          ] }
+      ]
+    },
+    {
+      "id": "1000-liegestuetze", "type": "challenge",
+      "title": "1.000 Liegestütze in 24 Tagen",
+      "tags": ["Challenge", "24 Tage", "ohne Geräte"],
+      "description": "Die bekannte Challenge: 1.000 Liegestütze, verteilt auf 24 Tage mit leichten und schweren Tagen. Du darfst jeden Tag aufteilen, etwa 20 + 20 + 10.",
+      "challenges": [ { "name": "1.000 Liegestütze", "exercise": "Liegestütze", "total": 1000, "days": 24 } ]
+    },
+    {
+      "id": "30-tage-kniebeugen", "type": "challenge",
+      "title": "30 Tage Kniebeugen",
+      "tags": ["Challenge", "30 Tage", "ohne Geräte"],
+      "description": "Jeden Tag ein paar mehr: Du beginnst mit 20 Kniebeugen und machst jeden Tag 2 mehr.",
+      "challenges": [ { "name": "30 Tage Kniebeugen", "exercise": "Kniebeugen", "start": 20, "step": 2, "days": 30 } ]
+    },
+    {
+      "id": "30-tage-ausfallschritte", "type": "challenge",
+      "title": "30 Tage Ausfallschritte",
+      "tags": ["Challenge", "30 Tage", "ohne Geräte"],
+      "description": "Jeden Tag 40 Ausfallschritte, also 20 je Bein. Gleichbleibend und gut für den Einstieg.",
+      "challenges": [ { "name": "30 Tage Ausfallschritte", "exercise": "Ausfallschritte", "reps": 40, "days": 30 } ]
+    }
+  ]
+}
+</script>
+<script src="templates.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modèles de programmes et de défis · Fitness Myk</title>
+<meta name="description" content="Programmes d’entraînement et défis prêts à l’emploi pour Fitness Myk&#160;: full body, push/pull/jambes, haut/bas du corps, abdos, 1&#160;000 pompes. À ajouter à l’application en un geste.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../templates.css">
+<link rel="alternate" hreflang="de" href="https://dersocke.github.io/fitness-myk/vorlagen.html">
+<link rel="alternate" hreflang="en" href="https://dersocke.github.io/fitness-myk/en/templates.html">
+<link rel="alternate" hreflang="fr" href="https://dersocke.github.io/fitness-myk/fr/modeles.html">
+</head>
+<body>
+
+<header class="tpl-head">
+  <div class="wrap">
+    <div class="tpl-top"><a class="back" href="./">← Fitness Myk</a><nav class="lang" aria-label="Langue"><a href="../vorlagen.html" lang="de" hreflang="de">DE</a><a href="../en/templates.html" lang="en" hreflang="en">EN</a><a href="modeles.html" lang="fr" aria-current="page">FR</a></nav></div>
+    <h1>Modèles de programmes et de défis</h1>
+    <p>Des programmes d’entraînement et des défis prêts à l’emploi. Ensuite, vous pouvez tout adapter dans l’application.</p>
+    <ol class="tpl-steps">
+      <li>Choisir un modèle</li>
+      <li>Toucher «&#160;Ajouter à Fitness Myk&#160;»</li>
+      <li>Vérifier dans l’application et ajouter</li>
+    </ol>
+  </div>
+</header>
+
+<main class="wrap tpl-main">
+  <p id="notice" class="tpl-notice" hidden></p>
+  <div class="tpl-filter" role="group" aria-label="Filtre">
+    <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+    <button type="button" data-filter="plan" aria-pressed="false">Programmes</button>
+    <button type="button" data-filter="challenge" aria-pressed="false">Défis</button>
+  </div>
+  <div id="templates" class="tpl-grid"></div>
+  <noscript><p>Cette page a besoin de JavaScript pour afficher les modèles.</p></noscript>
+
+  <p class="tpl-disclaimer">
+    Les modèles ne contiennent pas de charges. Si l’application connaît déjà un exercice, elle propose votre
+    dernière charge&#160;; sinon vous la saisissez lors de votre première séance. Les exercices que vous avez déjà
+    sont réutilisés pour garder votre historique&#160;; avant d’ajouter, vous pouvez associer chaque exercice à l’un des vôtres.
+  </p>
+  <p class="tpl-disclaimer">
+    Les modèles sont des suggestions générales et ne remplacent pas les conseils d’un coach ou d’un médecin.
+    Commencez léger, progressez doucement et écoutez votre corps.
+  </p>
+</main>
+
+<footer class="tpl-foot">
+  <div class="wrap"><a href="./">Accueil</a><a href="aide.html">Aide</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a></div>
+</footer>
+
+<script type="application/json" id="template-data">
+{
+  "lang": "fr-FR",
+  "ui": {
+    "add": "Ajouter à Fitness Myk",
+    "phoneOnly": "Ouvrez cette page sur votre téléphone (Android ou iPhone) pour l’ajouter.",
+    "iosMissing": "Rien ne se passe ? Fitness Myk n’est alors pas installée sur cet appareil ou sa version est antérieure à 1.12.",
+    "appStore": "Ouvrir l’App Store",
+    "desktopNote": "Pour ajouter un modèle, ouvrez cette page sur votre téléphone Android ou iPhone, le plus simple depuis l’application via le menu → Modèles.",
+    "showExercises": "Voir les exercices",
+    "showDetails": "Voir les détails",
+    "sets": "{sets} × {reps}",
+    "warmup": "{n} série d’échauffement",
+    "pause": "{s} s de repos",
+    "challenge": "{days} jours · {total} répétitions au total",
+    "rhythm": "jours légers et difficiles en alternance",
+    "rising": "de {a} à {b} par jour",
+    "daily": "{reps} chaque jour"
+  },
+  "exercises": {
+    "squat": { "name": "Squat", "pause": 120, "notes": "Pieds environ à largeur d’épaules, genoux dans l’axe des pieds. Dos droit, descendez aussi bas que possible en gardant une bonne technique." },
+    "bench": { "name": "Développé couché", "pause": 120, "notes": "Omoplates serrées et basses, pieds bien au sol. Descendez la barre sous contrôle vers le bas de la poitrine." },
+    "pulldown": { "name": "Tirage vertical", "pause": 90, "notes": "Poitrine sortie, tirez la barre vers le haut de la poitrine sans élan du dos." },
+    "rdl": { "name": "Soulevé de terre roumain", "pause": 120, "notes": "Genoux légèrement fléchis, hanches vers l’arrière, dos droit. La barre reste près des jambes." },
+    "dbpress": { "name": "Développé épaules haltères", "pause": 90, "notes": "Gainage du ventre, sans cambrer. Rapprochez presque les haltères au-dessus de la tête." },
+    "crunch": { "name": "Crunchs", "pause": 60, "notes": "Décollez seulement les épaules du sol, redescendez lentement." },
+    "incline": { "name": "Développé incliné haltères", "pause": 90, "notes": "Banc à 30 à 45 degrés. Descendez les haltères sous contrôle sur les côtés de la poitrine." },
+    "lateral": { "name": "Élévations latérales", "pause": 60, "notes": "Charge légère, bras légèrement fléchis, montez jusqu’à hauteur d’épaules sans élan." },
+    "pushdown": { "name": "Extension triceps à la poulie", "pause": 60, "notes": "Les coudes restent collés au corps, seuls les avant-bras bougent." },
+    "pullup": { "name": "Tractions", "pause": 120, "notes": "Depuis la suspension bras tendus jusqu’au menton au-dessus de la barre. Trop dur ? Avec un élastique ou à la machine assistée." },
+    "row": { "name": "Rowing barre", "pause": 90, "notes": "Buste penché en avant, dos droit, tirez la barre vers le nombril." },
+    "facepull": { "name": "Face pull", "pause": 60, "notes": "Corde à hauteur des yeux, tirez vers le visage en tournant les mains vers l’extérieur." },
+    "curl": { "name": "Curl haltères", "pause": 60, "notes": "Coudes près du corps, sans élan, redescendez lentement." },
+    "legpress": { "name": "Presse à cuisses", "pause": 90, "notes": "Pieds à largeur d’épaules, ne verrouillez pas complètement les genoux, le bas du dos reste contre le dossier." },
+    "legcurl": { "name": "Leg curl", "pause": 60, "notes": "Fléchissez lentement, marquez un temps d’arrêt, revenez sous contrôle." },
+    "calf": { "name": "Extensions mollets", "pause": 45, "notes": "Montez sur la pointe des pieds, tenez un instant, étirez bien en bas." },
+    "lunge": { "name": "Fentes", "pause": 90, "notes": "Grand pas, genou arrière vers le sol, genou avant au-dessus du pied. Répétitions par jambe." },
+    "legraise": { "name": "Relevés de jambes allongé", "pause": 45, "notes": "Le bas du dos reste au sol, redescendez les jambes lentement." },
+    "twist": { "name": "Russian twist", "pause": 45, "notes": "Buste légèrement incliné vers l’arrière, tournez le tronc et pas seulement les bras." },
+    "birddog": { "name": "Bird dog", "pause": 45, "notes": "À quatre pattes, tendez un bras et la jambe opposée, le bassin reste stable. Répétitions par côté." },
+    "backext": { "name": "Extensions lombaires", "pause": 45, "notes": "Remontez lentement jusqu’à l’alignement, sans hyperextension." }
+  },
+  "templates": [
+    {
+      "id": "full-body", "type": "plan",
+      "title": "Full body pour débutants",
+      "tags": ["Débutant", "2 à 3× par semaine", "Salle"],
+      "description": "Un programme pour tout le corps avec six exercices de base. Idéal pour les premiers mois : deux à trois fois par semaine, avec au moins un jour de repos entre deux séances.",
+      "plans": [
+        { "name": "Full body", "notes": "Commencez léger avec une bonne technique. Quand vous faites toutes les répétitions de chaque série, ajoutez un peu de charge la fois suivante.",
+          "entries": [
+            { "exercise": "squat", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 10, "pause": 120 }, { "reps": 10, "pause": 120 }, { "reps": 10, "pause": 120 } ] },
+            { "exercise": "bench", "sets": 3, "reps": 10, "pause": 90 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "crunch", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "push-pull-jambes", "type": "plan",
+      "title": "Push / Pull / Jambes",
+      "tags": ["Avancé", "3 à 6× par semaine", "Salle"],
+      "description": "Trois programmes répartis en poussée, tirage et jambes. Vous les enchaînez dans l’ordre, une ou deux fois par semaine.",
+      "plans": [
+        { "name": "Push", "notes": "Pectoraux, épaules et triceps.",
+          "entries": [
+            { "exercise": "bench", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 } ] },
+            { "exercise": "incline", "sets": 3, "reps": 10 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "lateral", "sets": 3, "reps": 12 },
+            { "exercise": "pushdown", "sets": 3, "reps": 12 }
+          ] },
+        { "name": "Pull", "notes": "Dos et biceps.",
+          "entries": [
+            { "exercise": "pullup", "sets": 3, "reps": 8 },
+            { "exercise": "row", "sets": 3, "reps": 10 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "facepull", "sets": 3, "reps": 15 },
+            { "exercise": "curl", "sets": 3, "reps": 12 }
+          ] },
+        { "name": "Jambes", "notes": "Jambes et fessiers.",
+          "entries": [
+            { "exercise": "squat", "rows": [ { "reps": 12, "pause": 60, "warmup": true }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 }, { "reps": 8, "pause": 120 } ] },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "legpress", "sets": 3, "reps": 12 },
+            { "exercise": "legcurl", "sets": 3, "reps": 12 },
+            { "exercise": "calf", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "haut-bas", "type": "plan",
+      "title": "Haut / Bas du corps",
+      "tags": ["Intermédiaire", "4× par semaine", "Salle"],
+      "description": "Deux programmes en alternance, chacun deux fois par semaine. Plus varié que le full body, moins exigeant que push/pull/jambes.",
+      "plans": [
+        { "name": "Haut du corps",
+          "entries": [
+            { "exercise": "bench", "sets": 3, "reps": 8 },
+            { "exercise": "row", "sets": 3, "reps": 8, "pause": 120 },
+            { "exercise": "dbpress", "sets": 3, "reps": 10 },
+            { "exercise": "pulldown", "sets": 3, "reps": 10 },
+            { "exercise": "curl", "sets": 2, "reps": 12 },
+            { "exercise": "pushdown", "sets": 2, "reps": 12 }
+          ] },
+        { "name": "Bas du corps",
+          "entries": [
+            { "exercise": "squat", "sets": 3, "reps": 8 },
+            { "exercise": "rdl", "sets": 3, "reps": 10 },
+            { "exercise": "lunge", "sets": 3, "reps": 10 },
+            { "exercise": "legcurl", "sets": 3, "reps": 12 },
+            { "exercise": "calf", "sets": 3, "reps": 15 },
+            { "exercise": "crunch", "sets": 3, "reps": 15 }
+          ] }
+      ]
+    },
+    {
+      "id": "abdos-gainage", "type": "plan",
+      "title": "Abdos et gainage",
+      "tags": ["Pour tous", "sans matériel", "environ 15 minutes"],
+      "description": "Un programme court pour les abdos et le bas du dos, sans matériel. Idéal en fin de séance ou à la maison.",
+      "plans": [
+        { "name": "Abdos et gainage", "notes": "Lentement et sous contrôle, gardez le ventre gainé.",
+          "entries": [
+            { "exercise": "crunch", "sets": 3, "reps": 15, "pause": 45 },
+            { "exercise": "legraise", "sets": 3, "reps": 12 },
+            { "exercise": "twist", "sets": 3, "reps": 20 },
+            { "exercise": "birddog", "sets": 3, "reps": 10 },
+            { "exercise": "backext", "sets": 3, "reps": 12 }
+          ] }
+      ]
+    },
+    {
+      "id": "1000-pompes", "type": "challenge",
+      "title": "1 000 pompes en 24 jours",
+      "tags": ["Défi", "24 jours", "sans matériel"],
+      "description": "Le défi bien connu : 1 000 pompes réparties sur 24 jours, avec des jours légers et des jours difficiles. Vous pouvez fractionner chaque journée, par exemple 20 + 20 + 10.",
+      "challenges": [ { "name": "1 000 pompes", "exercise": "Pompes", "total": 1000, "days": 24 } ]
+    },
+    {
+      "id": "30-jours-squats", "type": "challenge",
+      "title": "30 jours de squats",
+      "tags": ["Défi", "30 jours", "sans matériel"],
+      "description": "Un peu plus chaque jour : vous commencez avec 20 squats et vous en ajoutez 2 chaque jour.",
+      "challenges": [ { "name": "30 jours de squats", "exercise": "Squats", "start": 20, "step": 2, "days": 30 } ]
+    },
+    {
+      "id": "30-jours-fentes", "type": "challenge",
+      "title": "30 jours de fentes",
+      "tags": ["Défi", "30 jours", "sans matériel"],
+      "description": "40 fentes chaque jour, soit 20 par jambe. Régulier et idéal pour commencer.",
+      "challenges": [ { "name": "30 jours de fentes", "exercise": "Fentes", "reps": 40, "days": 30 } ]
+    }
+  ]
+}
+</script>
+<script src="../templates.js"></script>
+</body>
+</html>
