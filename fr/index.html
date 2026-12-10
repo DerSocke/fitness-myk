@@ -56,7 +56,7 @@
     <div class="features">
       <div>
         <h3>Sur la montre</h3>
-        <ul class="check">
+        <ul class="check" data-more="Afficher les {n} fonctions" data-less="Afficher moins">
           <li>Le poids et les répétitions de chaque série viennent directement de ton programme</li>
           <li>Un toucher valide la série, avec de grands boutons</li>
           <li>Changer le poids par pas de 2,5 kg ou le régler précisément à 0,25 kg près avec une molette</li>
@@ -71,7 +71,7 @@
       </div>
       <div>
         <h3>Sur le téléphone</h3>
-        <ul class="check">
+        <ul class="check" data-more="Afficher les {n} fonctions" data-less="Afficher moins">
           <li>S’entraîner aussi sans montre&#160;: valider les séries sur le téléphone, avec minuteur de repos, vibration et décompte dans la notification</li>
           <li>Annonces vocales en option pendant l’entraînement sur le téléphone&#160;: fin de la pause, exercice suivant, note de l’exercice et fin de la séance</li>
           <li>Créer des exercices et des programmes et définir leur ordre</li>
@@ -92,6 +92,7 @@
       </div>
     </div>
 
+    <div class="shots" data-more="Afficher toutes les captures en grand" data-less="Afficher en petit">
     <h3 class="gallery-title">Captures d’écran de la montre <small style="font-weight:400;color:var(--muted)">(version allemande)</small></h3>
     <div class="gallery">
       <figure><a href="../img/uhr-1-satz.png"><div class="shot-watch"><img src="../img/uhr-1-satz.png" alt="Montre&#160;: série 2 sur 4 développé couché, 60 kg × 12, coche pour valider" loading="lazy"></div></a>
@@ -126,6 +127,7 @@
         <figcaption>Chaque séance avec toutes ses séries</figcaption></figure>
       <figure><a href="../img/handy-7-verlauf.png"><div class="shot-phone"><img src="../img/handy-7-verlauf.png" alt="Téléphone&#160;: historique des séances" loading="lazy"></div></a>
         <figcaption>Historique de toutes les séances</figcaption></figure>
+    </div>
     </div>
   </div>
 </section>
@@ -210,5 +212,6 @@
   </div>
 </footer>
 
+<script src="../site.js"></script>
 </body>
 </html>

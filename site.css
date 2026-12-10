@@ -76,6 +76,21 @@ ul.check li::before { content:""; position:absolute; left:0; top:.45em; width:.8
 .shot-watch img, .shot-phone img { width:100%; height:100%; display:block; object-fit:cover; }
 .gallery figure a { display:inline-block; }
 
+/* Einklappen (site.js): Funktionslisten nach 10 Punkten, Bildschirmfotos als kleiner Streifen */
+ul.check.collapsed > li:nth-child(n+11) { display:none; }
+.more-btn { margin-top:1rem; padding:.5rem 1.1rem; border-radius:999px; border:2px solid var(--accent);
+            background:transparent; color:var(--accent-dark); font:inherit; font-weight:600; cursor:pointer; }
+.more-btn:hover { background:var(--accent); color:#fff; }
+@media (prefers-color-scheme: dark) { .more-btn { color:var(--link); } }
+.shots.compact .gallery-title { margin:1.75rem 0 .25rem; }
+.shots.compact .gallery { flex-wrap:nowrap; overflow-x:auto; gap:.75rem; padding:.5rem .25rem 1rem; }
+.shots.compact figcaption { display:none; }
+.shots.compact .gallery a { cursor:zoom-in; }
+.shots.compact .shot-watch { width:88px; height:88px; margin:8px;
+                             box-shadow:0 0 0 5px #2b2b2b, 0 0 0 6px #555, 0 4px 10px rgba(0,0,0,.25); }
+.shots.compact .shot-phone { width:72px; margin:4px; border-radius:10px;
+                             box-shadow:0 0 0 3px #1f1f1f, 0 4px 10px rgba(0,0,0,.25); }
+
 .video { display:grid; grid-template-columns:auto 1fr; gap:2rem; align-items:center; }
 .video .shot-watch { width:180px; height:180px; position:relative; }
 .video .play { position:absolute; inset:0; display:grid; place-items:center; background:rgba(0,0,0,.35); }
