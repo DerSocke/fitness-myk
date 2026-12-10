@@ -12,8 +12,22 @@
 <link rel="alternate" hreflang="fr" href="https://dersocke.github.io/fitness-myk/fr/">
 </head>
 <body>
+<details class="jump">
+  <summary title="Menü"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="sr">Menü</span></summary>
+  <nav aria-label="Seitenübersicht">
+    <a href="#top">Seitenanfang</a>
+    <a href="#training">So läuft das Training</a>
+    <a href="#funktionen">Funktionen</a>
+    <a class="sub" href="#uhr">Auf der Uhr</a>
+    <a class="sub" href="#handy">Auf dem Handy</a>
+    <a class="sub" href="#bildschirmfotos">Bildschirmfotos</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#gut-zu-wissen">Gut zu wissen</a>
+    <a href="#download">Jetzt laden</a>
+  </nav>
+</details>
 
-<header class="hero">
+<header class="hero" id="top">
   <div class="langbar"><nav class="lang" aria-label="Sprache"><a href="./" lang="de" aria-current="page">DE</a><a href="en/" lang="en" hreflang="en">EN</a><a href="fr/" lang="fr" hreflang="fr">FR</a></nav></div>
   <div class="wrap">
     <div>
@@ -36,7 +50,7 @@
 
 <main>
 
-<section>
+<section id="training">
   <div class="wrap">
     <h2>So läuft das Training</h2>
     <p class="intro">Im Studio brauchst du nur deine Uhr, oder dein Handy, wenn du keine Uhr hast. Große Schaltflächen und Vibration statt Ton, damit es auch mit verschwitzten Fingern klappt.</p>
@@ -55,7 +69,7 @@
     <p class="intro">Trainieren kannst du an der Uhr oder am Handy, Pläne, Verlauf und Statistik hast du am Handy. Mit Uhr gleichen sich beide automatisch ab, sobald sie verbunden sind.</p>
     <div class="features">
       <div>
-        <h3>Auf der Uhr</h3>
+        <h3 id="uhr">Auf der Uhr</h3>
         <ul class="check" data-more="Alle {n} Funktionen anzeigen" data-less="Weniger anzeigen">
           <li>Gewicht und Wiederholungen für jeden Satz kommen direkt aus deinem Plan</li>
           <li>Ein Tipp hakt den Satz ab, mit großen Schaltflächen</li>
@@ -70,7 +84,7 @@
         </ul>
       </div>
       <div>
-        <h3>Auf dem Handy</h3>
+        <h3 id="handy">Auf dem Handy</h3>
         <ul class="check" data-more="Alle {n} Funktionen anzeigen" data-less="Weniger anzeigen">
           <li>Training auch ganz ohne Uhr: Sätze am Handy abhaken, mit Pausentimer, Vibration und Anzeige in der Benachrichtigung</li>
           <li>Auf Wunsch Ansagen beim Training am Handy: Pausenende, nächste Übung, Notiz zur Übung und Trainingsende</li>
@@ -92,7 +106,7 @@
       </div>
     </div>
 
-    <div class="shots" data-more="Alle Bildschirmfotos groß anzeigen" data-less="Kleiner anzeigen">
+    <div class="shots" id="bildschirmfotos" data-more="Alle Bildschirmfotos groß anzeigen" data-less="Kleiner anzeigen">
     <h3 class="gallery-title">Bildschirmfotos Uhr</h3>
     <div class="gallery">
       <figure><a href="img/uhr-1-satz.png"><div class="shot-watch"><img src="img/uhr-1-satz.png" alt="Uhr: Satz 2 von 4 Bankdrücken, 60 kg × 12, Haken zum Abhaken" loading="lazy"></div></a>
@@ -158,7 +172,7 @@
   </div>
 </section>
 
-<section>
+<section id="gut-zu-wissen">
   <div class="wrap">
     <h2>Gut zu wissen</h2>
     <div class="cards" style="margin-top:1.5rem">

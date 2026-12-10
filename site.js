@@ -51,3 +51,14 @@
     });
   }
 })();
+
+// Sprungmenü (<details class="jump">): nach Auswahl, Klick daneben oder Escape schließen.
+(function () {
+  var menu = document.querySelector('details.jump');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) { if (e.target.closest('nav a')) menu.open = false; });
+  document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
+})();

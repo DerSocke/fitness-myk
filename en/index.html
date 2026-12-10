@@ -12,8 +12,22 @@
 <link rel="alternate" hreflang="fr" href="https://dersocke.github.io/fitness-myk/fr/">
 </head>
 <body>
+<details class="jump">
+  <summary title="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="sr">Menu</span></summary>
+  <nav aria-label="Page contents">
+    <a href="#top">Top of page</a>
+    <a href="#workout">How a workout goes</a>
+    <a href="#features">Features</a>
+    <a class="sub" href="#watch">On the watch</a>
+    <a class="sub" href="#phone">On the phone</a>
+    <a class="sub" href="#screenshots">Screenshots</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#good-to-know">Good to know</a>
+    <a href="#download">Download now</a>
+  </nav>
+</details>
 
-<header class="hero">
+<header class="hero" id="top">
   <div class="langbar"><nav class="lang" aria-label="Language"><a href="../" lang="de" hreflang="de">DE</a><a href="./" lang="en" aria-current="page">EN</a><a href="../fr/" lang="fr" hreflang="fr">FR</a></nav></div>
   <div class="wrap">
     <div>
@@ -36,7 +50,7 @@
 
 <main>
 
-<section>
+<section id="workout">
   <div class="wrap">
     <h2>How a workout goes</h2>
     <p class="intro">At the gym all you need is your watch, or your phone if you don't have a watch. Big buttons and vibration instead of sound, so it works even with sweaty fingers.</p>
@@ -55,7 +69,7 @@
     <p class="intro">You can train on the watch or on the phone, and plans, history and statistics live on the phone. With a watch, both sync automatically as soon as they are connected.</p>
     <div class="features">
       <div>
-        <h3>On the watch</h3>
+        <h3 id="watch">On the watch</h3>
         <ul class="check" data-more="Show all {n} features" data-less="Show less">
           <li>Weight and reps for every set come straight from your plan</li>
           <li>One tap checks off the set, with big buttons</li>
@@ -70,7 +84,7 @@
         </ul>
       </div>
       <div>
-        <h3>On the phone</h3>
+        <h3 id="phone">On the phone</h3>
         <ul class="check" data-more="Show all {n} features" data-less="Show less">
           <li>Train without any watch: check off sets on the phone, with rest timer, vibration and countdown in the notification</li>
           <li>Optional voice announcements during a workout on the phone: end of rest, next exercise, exercise note and end of workout</li>
@@ -92,7 +106,7 @@
       </div>
     </div>
 
-    <div class="shots" data-more="Show all screenshots large" data-less="Show smaller">
+    <div class="shots" id="screenshots" data-more="Show all screenshots large" data-less="Show smaller">
     <h3 class="gallery-title">Watch screenshots <small style="font-weight:400;color:var(--muted)">(German version)</small></h3>
     <div class="gallery">
       <figure><a href="../img/uhr-1-satz.png"><div class="shot-watch"><img src="../img/uhr-1-satz.png" alt="Watch: set 2 of 4 bench press, 60 kg × 12, check mark to check off" loading="lazy"></div></a>
@@ -158,7 +172,7 @@
   </div>
 </section>
 
-<section>
+<section id="good-to-know">
   <div class="wrap">
     <h2>Good to know</h2>
     <div class="cards" style="margin-top:1.5rem">

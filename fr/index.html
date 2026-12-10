@@ -12,8 +12,22 @@
 <link rel="alternate" hreflang="fr" href="https://dersocke.github.io/fitness-myk/fr/">
 </head>
 <body>
+<details class="jump">
+  <summary title="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="sr">Menu</span></summary>
+  <nav aria-label="Sommaire">
+    <a href="#top">Haut de page</a>
+    <a href="#seance">Le déroulé d’une séance</a>
+    <a href="#fonctions">Fonctions</a>
+    <a class="sub" href="#montre">Sur la montre</a>
+    <a class="sub" href="#telephone">Sur le téléphone</a>
+    <a class="sub" href="#captures">Captures d’écran</a>
+    <a href="#defis">Défis</a>
+    <a href="#bon-a-savoir">Bon à savoir</a>
+    <a href="#telecharger">Télécharger</a>
+  </nav>
+</details>
 
-<header class="hero">
+<header class="hero" id="top">
   <div class="langbar"><nav class="lang" aria-label="Langue"><a href="../" lang="de" hreflang="de">DE</a><a href="../en/" lang="en" hreflang="en">EN</a><a href="./" lang="fr" aria-current="page">FR</a></nav></div>
   <div class="wrap">
     <div>
@@ -36,7 +50,7 @@
 
 <main>
 
-<section>
+<section id="seance">
   <div class="wrap">
     <h2>Le déroulé d’une séance</h2>
     <p class="intro">À la salle, il te suffit de ta montre, ou de ton téléphone si tu n’as pas de montre. De grands boutons et des vibrations au lieu du son, pour que ça marche même avec les doigts en sueur.</p>
@@ -55,7 +69,7 @@
     <p class="intro">Tu peux t’entraîner sur la montre ou sur le téléphone, et tu retrouves programmes, historique et statistiques sur le téléphone. Avec une montre, les deux se synchronisent automatiquement dès qu’ils sont connectés.</p>
     <div class="features">
       <div>
-        <h3>Sur la montre</h3>
+        <h3 id="montre">Sur la montre</h3>
         <ul class="check" data-more="Afficher les {n} fonctions" data-less="Afficher moins">
           <li>Le poids et les répétitions de chaque série viennent directement de ton programme</li>
           <li>Un toucher valide la série, avec de grands boutons</li>
@@ -70,7 +84,7 @@
         </ul>
       </div>
       <div>
-        <h3>Sur le téléphone</h3>
+        <h3 id="telephone">Sur le téléphone</h3>
         <ul class="check" data-more="Afficher les {n} fonctions" data-less="Afficher moins">
           <li>S’entraîner aussi sans montre&#160;: valider les séries sur le téléphone, avec minuteur de repos, vibration et décompte dans la notification</li>
           <li>Annonces vocales en option pendant l’entraînement sur le téléphone&#160;: fin de la pause, exercice suivant, note de l’exercice et fin de la séance</li>
@@ -92,7 +106,7 @@
       </div>
     </div>
 
-    <div class="shots" data-more="Afficher toutes les captures en grand" data-less="Afficher en petit">
+    <div class="shots" id="captures" data-more="Afficher toutes les captures en grand" data-less="Afficher en petit">
     <h3 class="gallery-title">Captures d’écran de la montre <small style="font-weight:400;color:var(--muted)">(version allemande)</small></h3>
     <div class="gallery">
       <figure><a href="../img/uhr-1-satz.png"><div class="shot-watch"><img src="../img/uhr-1-satz.png" alt="Montre&#160;: série 2 sur 4 développé couché, 60 kg × 12, coche pour valider" loading="lazy"></div></a>
@@ -158,7 +172,7 @@
   </div>
 </section>
 
-<section>
+<section id="bon-a-savoir">
   <div class="wrap">
     <h2>Bon à savoir</h2>
     <div class="cards" style="margin-top:1.5rem">

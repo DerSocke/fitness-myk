@@ -135,3 +135,26 @@ footer nav a { margin-right:1.25rem; }
 .lang a { color:#fff; text-decoration:none; padding:.2rem .6rem; border-radius:999px; opacity:.85; }
 .lang a:hover { opacity:1; background:rgba(255,255,255,.15); }
 .lang a[aria-current] { background:#fff; color:var(--accent-dark); opacity:1; }
+
+/* Sprungmenü oben links, bleibt beim Scrollen sichtbar */
+html { scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+[id] { scroll-margin-top:4.5rem; }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.jump { position:fixed; top:.75rem; left:.75rem; z-index:100; }
+.jump summary { list-style:none; display:grid; place-items:center; width:44px; height:44px; border-radius:50%;
+                background:var(--card); color:var(--accent-dark); border:1px solid var(--line); cursor:pointer;
+                box-shadow:0 4px 14px rgba(0,0,0,.18); }
+.jump summary::-webkit-details-marker { display:none; }
+.jump summary:hover { filter:brightness(.96); }
+.jump[open] summary { background:var(--accent); color:#fff; border-color:var(--accent); }
+.jump nav { margin-top:.5rem; min-width:15rem; max-height:calc(100vh - 6rem); overflow-y:auto;
+            background:var(--card); border:1px solid var(--line); border-radius:14px; padding:.4rem;
+            box-shadow:0 10px 30px rgba(0,0,0,.2); }
+.jump nav a { display:block; padding:.5rem .8rem; border-radius:8px; color:var(--text); text-decoration:none; }
+.jump nav a.sub { padding-left:1.8rem; color:var(--muted); }
+.jump nav a:hover, .jump nav a:focus-visible { background:var(--bg-alt); color:var(--accent-dark); }
+@media (prefers-color-scheme: dark) {
+  .jump summary { color:var(--link); }
+  .jump nav a:hover, .jump nav a:focus-visible { color:var(--link); }
+}
