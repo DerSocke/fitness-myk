@@ -110,7 +110,6 @@ footer nav a { margin-right:1.25rem; }
   .features, .cards { grid-template-columns:1fr; }
   .video { grid-template-columns:1fr; justify-items:start; }
   .stores { grid-template-columns:1fr; }
-  .store .qr, .qr-hint { display:none; }
 }
 @media (max-width: 480px) { .steps { grid-template-columns:1fr; } }
 
